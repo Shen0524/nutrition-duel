@@ -14,5 +14,6 @@ window.APP_CONFIG = {
   trueLabel: "說法正確",
   falseLabel: "這是謠言",
   footer: "適合營養衛教、健康促進、闖關活動與課堂教學使用。<br>掃 QR Code 即可雙人對戰，無需安裝任何 App。",
+  masterLabel: "營養達人",                      // 勝利畫面顯示「營養達人就是你！」
   adminPass: "reset2026"                           // 「重置統計」按鈕的管理密碼，請自行修改
 };
